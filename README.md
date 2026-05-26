@@ -7,11 +7,6 @@
 
 
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-
-
-
 ![DAX](https://img.shields.io/badge/DAX-FF6B6B?style=for-the-badge&logo=powerbi&logoColor=white)
 
 
@@ -24,15 +19,14 @@
 ---
 
 ## 📌 Overview
-> An end-to-end Business Intelligence project analyzing 
-> seasonal sales patterns, order volume trends, and 
-> quantity fluctuations across a full fiscal year 
+> An end-to-end Business Intelligence project analyzing
+> seasonal sales patterns, order volume trends, and
+> quantity fluctuations across a full fiscal year
 > using Microsoft Power BI.
 
 ---
 
 ## 📸 Dashboard Preview
-
 
 
 ![Sales Dashboard](chart.png)
@@ -58,17 +52,16 @@
 |------|---------|---------|
 | Power BI Desktop | Latest | Dashboard & Visualization |
 | DAX | — | Custom Measures & KPIs |
-| SQL | — | Data Extraction |
 | GitHub | — | Version Control |
 
 ---
 
 ## 📂 Dataset Information
 - **Source:** Sales_Data1
-- **Fields:** OrderDate, Quantity, ProductLine, 
-  CustomerName, Status, Territory
+- **Fields:** OrderDate, QuantityOrdered,
+  ProductLine, CustomerName,
+  Status, Territory
 - **Coverage:** 12 months (Full Calendar Year)
-- **Records:** Multi-thousand order transactions
 
 ---
 
